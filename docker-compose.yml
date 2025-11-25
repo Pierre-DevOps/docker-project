@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  powershell-app:
+    build: .
+    container_name: ps-docker
+    volumes:
+      - ./scripts:/app/scripts
+    tty: true
